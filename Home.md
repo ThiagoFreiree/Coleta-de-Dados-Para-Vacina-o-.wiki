@@ -75,7 +75,5 @@ Crie sua branch: git checkout -b feature/minha-feature
 Faça suas alterações e commit: git commit -m 'Minha feature'
 
 Envie para sua branch: git push origin feature/minha-feature
-![Sem título](https://github.com/user-attachments/assets/0eb304d5-d88f-441a-b8c6-23872606eadd)
 
-Abra um Pull Request.
 ![Sem título](https://github.com/user-attachments/assets/ea08dd19-de22-4e5c-882e-36b79842b21d)
