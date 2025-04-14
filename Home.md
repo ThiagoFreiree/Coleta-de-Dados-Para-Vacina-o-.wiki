@@ -76,4 +76,4 @@ Faça suas alterações e commit: git commit -m 'Minha feature'
 
 Envie para sua branch: git push origin feature/minha-feature
 
-![Sem título](https://github.com/user-attachments/assets/ea08dd19-de22-4e5c-882e-36b79842b21d)
+![Sem título](https://github.com/user-attachments/assets/a92d0381-ded6-4ca3-84c7-f08f045e2b29)
